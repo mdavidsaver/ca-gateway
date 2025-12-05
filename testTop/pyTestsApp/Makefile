@@ -19,7 +19,7 @@ USE_PCRE ?= NO
 PVLIST_YES = pvlist_pcre.txt
 PVLIST_NO = pvlist_bre.txt
 
-PYTEST_OPTIONS ?= -v
+PYTEST_OPTIONS ?= -v --log-level=DEBUG
 JUNIT_PREFIX ?= gateway_tests_
 
 CLEANS += *.pyc $(TEST_FILES) pvlist.txt gateway.* *.tap
